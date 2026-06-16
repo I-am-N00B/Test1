@@ -1,11 +1,9 @@
 import csv
 import json
-import docx
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import RGBColor
 from docx.shared import Pt
-from docx.enum.style import WD_STYLE_TYPE
 
 
 doc = Document()
